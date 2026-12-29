@@ -17,6 +17,7 @@ export default [
         window: 'readonly',
         document: 'readonly',
         localStorage: 'readonly',
+        sessionStorage: 'readonly',
         console: 'readonly',
         fetch: 'readonly',
         navigator: 'readonly',
