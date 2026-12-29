@@ -1,14 +1,17 @@
 import { useState } from 'react';
-import { Check, Copy, Mail, Phone, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Mail, Phone, ShieldCheck } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import ContactForm from '../components/ContactForm.jsx';
 import SectionTitle from '../components/SectionTitle.jsx';
 import Card from '../components/Card.jsx';
+import TelegramIcon from '../components/TelegramIcon.jsx';
 
 export default function Contact() {
   const { t } = useTranslation();
   const [copied, setCopied] = useState(false);
   const email = t('contact.info.email');
+  const telegramUrl = t('contact.info.telegram');
+  const telegramHandle = t('contact.info.telegramHandle');
   const cards = t('contact.cards', { returnObjects: true });
 
   const handleCopyEmail = async () => {
@@ -52,7 +55,7 @@ export default function Contact() {
                       <Icon size={22} aria-hidden="true" />
                     </span>
                     <div className="min-w-0 flex-1">
-                      <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-muted dark:text-slate-400">
+                      <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-muted dark:text-slate-400">
                         {item.label}
                       </h3>
                       <a
@@ -76,6 +79,38 @@ export default function Contact() {
                 </Card>
               );
             })}
+
+            <Card
+              hover={false}
+              className="border-sky-200/90 bg-gradient-to-br from-sky-50 via-white to-blue-50 p-6 dark:border-sky-900/70 dark:from-sky-950/50 dark:via-slate-900 dark:to-slate-900"
+            >
+              <div className="flex items-start gap-4">
+                <span className="inline-flex h-12 w-12 flex-none items-center justify-center rounded-2xl bg-[#229ED9] text-white shadow-sm shadow-sky-500/30">
+                  <TelegramIcon size={24} />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-sky-700 dark:text-sky-300">
+                    {t('contact.telegram.label')}
+                  </h3>
+                  <p className="mt-1.5 break-all text-base font-semibold text-ink dark:text-white">
+                    {telegramHandle}
+                  </p>
+                  <p className="mt-1.5 text-sm leading-6 text-muted dark:text-slate-300">
+                    {t('contact.telegram.description')}
+                  </p>
+                  <a
+                    href={telegramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#229ED9] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#1c8cc2] active:scale-[0.98]"
+                  >
+                    <TelegramIcon size={15} />
+                    <span>{t('contact.telegram.cta')}</span>
+                    <ArrowUpRight size={15} aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+            </Card>
 
             <Card hover={false} className="border-emerald-200/80 bg-emerald-50/70 p-6 dark:border-emerald-900/70 dark:bg-emerald-950/30">
               <div className="flex items-start gap-4">

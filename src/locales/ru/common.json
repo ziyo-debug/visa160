@@ -144,16 +144,23 @@
       "copyEmail": "Копировать email",
       "copied": "Скопировано!"
     },
+    "telegram": {
+      "label": "Telegram-канал",
+      "description": "Подписывайтесь на обновления, объявления и полезные советы прямо в Telegram.",
+      "cta": "Перейти в канал"
+    },
     "note": {
       "title": "Напоминание о безопасности",
       "description": "В целях безопасности не указывайте полные паспортные данные, сканы документов или платежную информацию."
     },
     "info": {
-      "phone": "+998 71 000 00 00",
-      "email": "sarvarabdullayev1997@gmail.com"
+      "phone": "+998 90 805 93 99",
+      "email": "sarvarabdullayev1997@gmail.com",
+      "telegram": "https://t.me/The_American_Dream_Uz",
+      "telegramHandle": "@The_American_Dream_Uz"
     },
     "cards": [
-      { "type": "phone", "label": "Телефон", "value": "+998 71 000 00 00" },
+      { "type": "phone", "label": "Телефон", "value": "+998 90 805 93 99" },
       { "type": "email", "label": "Email", "value": "sarvarabdullayev1997@gmail.com" }
     ]
   },

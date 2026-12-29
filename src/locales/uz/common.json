@@ -144,16 +144,23 @@
       "copyEmail": "Emailni nusxalash",
       "copied": "Nusxalandi!"
     },
+    "telegram": {
+      "label": "Telegram kanal",
+      "description": "Yangiliklar, e’lonlar va foydali maslahatlarni to‘g‘ridan-to‘g‘ri Telegramda kuzatib boring.",
+      "cta": "Kanalga obuna bo‘lish"
+    },
     "note": {
       "title": "Xavfsizlik eslatmasi",
       "description": "Xavfsizligingiz uchun xabarda to‘liq pasport raqamlari, hujjat nusxalari yoki to‘lov ma’lumotlarini yozmang."
     },
     "info": {
-      "phone": "+998 71 000 00 00",
-      "email": "sarvarabdullayev1997@gmail.com"
+      "phone": "+998 90 805 93 99",
+      "email": "sarvarabdullayev1997@gmail.com",
+      "telegram": "https://t.me/The_American_Dream_Uz",
+      "telegramHandle": "@The_American_Dream_Uz"
     },
     "cards": [
-      { "type": "phone", "label": "Telefon", "value": "+998 71 000 00 00" },
+      { "type": "phone", "label": "Telefon", "value": "+998 90 805 93 99" },
       { "type": "email", "label": "Email", "value": "sarvarabdullayev1997@gmail.com" }
     ]
   },

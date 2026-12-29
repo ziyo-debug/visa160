@@ -144,16 +144,23 @@
       "copyEmail": "Copy email",
       "copied": "Copied!"
     },
+    "telegram": {
+      "label": "Telegram channel",
+      "description": "Follow official updates, announcements, and helpful guidance directly on Telegram.",
+      "cta": "Join channel"
+    },
     "note": {
       "title": "Privacy reminder",
       "description": "For your safety, please do not include full passport numbers, scans, or payment details in your message."
     },
     "info": {
-      "phone": "+998 71 000 00 00",
-      "email": "sarvarabdullayev1997@gmail.com"
+      "phone": "+998 90 805 93 99",
+      "email": "sarvarabdullayev1997@gmail.com",
+      "telegram": "https://t.me/The_American_Dream_Uz",
+      "telegramHandle": "@The_American_Dream_Uz"
     },
     "cards": [
-      { "type": "phone", "label": "Phone", "value": "+998 71 000 00 00" },
+      { "type": "phone", "label": "Phone", "value": "+998 90 805 93 99" },
       { "type": "email", "label": "Email", "value": "sarvarabdullayev1997@gmail.com" }
     ]
   },
