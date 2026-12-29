@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" role="img" aria-labelledby="title">
+  <title id="title">Statue of Liberty illustration</title>
+  <path d="M181 151c34 0 61 29 56 65l-21 159h-70l-22-159c-5-36 23-65 57-65z" fill="#7FC8B4"/>
+  <path d="M136 221c-34 28-53 64-58 109l31 2c8-39 23-65 46-82z" fill="#66B7A3"/>
+  <path d="M227 220c29 26 44 60 50 112l-29 1c-5-42-17-68-39-83z" fill="#66B7A3"/>
+  <path d="M138 143h84l-14 25h-56z" fill="#5AAE9B"/>
+  <path d="M151 116h60l20 27H131z" fill="#7FC8B4"/>
+  <path d="M164 76h32l15 40h-62z" fill="#66B7A3"/>
+  <path d="M180 39l8 43h-16zM139 58l27 34-15 8zM221 58l-12 42-15-8zM112 94l43 12-8 15zM248 94l-35 27-8-15z" fill="#5AAE9B"/>
+  <path d="M215 114l56-78 16 11-47 89z" fill="#66B7A3"/>
+  <path d="M275 26l20 21-31 7z" fill="#F6C85F"/>
+  <rect x="134" y="372" width="94" height="42" rx="4" fill="#0F4C81" opacity=".78"/>
+  <rect x="109" y="413" width="145" height="50" rx="5" fill="#0F4C81" opacity=".65"/>
+  <rect x="83" y="461" width="198" height="34" rx="4" fill="#0F4C81" opacity=".5"/>
+</svg>

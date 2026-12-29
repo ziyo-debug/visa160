@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Golden Gate Bridge illustration</title>
+  <path d="M0 267c89-38 155-33 233-8 93 30 170 32 242 5 64-24 109-25 165-2v98H0z" fill="#DDEBEE"/>
+  <path d="M72 250h496" stroke="#C04A2B" stroke-width="16" stroke-linecap="round"/>
+  <path d="M128 252V91M512 252V91" stroke="#C04A2B" stroke-width="20" stroke-linecap="round"/>
+  <path d="M112 111h32M496 111h32" stroke="#C04A2B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M128 96c97 84 287 84 384 0" fill="none" stroke="#C04A2B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M180 160v91M238 183v68M296 195v56M354 195v56M412 183v68M470 160v91" stroke="#C04A2B" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <path d="M95 284h450" stroke="#0F4C81" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+  <circle cx="535" cy="65" r="34" fill="#F6C85F" opacity=".75"/>
+</svg>

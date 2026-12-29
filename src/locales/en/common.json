@@ -1,0 +1,200 @@
+{
+  "brand": { "name": "Amerika Sehrli Diyor", "tagline": "Registration support" },
+  "nav": {
+    "primary": "Primary navigation",
+    "home": "Home",
+    "visa": "Visa Registration",
+    "faq": "FAQ",
+    "about": "About Uzbekistan",
+    "contact": "Contact",
+    "languageSwitcher": "Language switcher",
+    "changeLanguage": "Change language to",
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "verifyTitle": "Verify before travel",
+    "verifyText": "This website provides practical placeholder guidance. Visa registration rules can change and must be verified with official Uzbek government sources, your host, hotel, or licensed travel operator before deployment or travel."
+  },
+  "seo": {
+    "home": { "title": "Visa Registration in Uzbekistan", "description": "Multilingual guidance for foreign visitors registering their stay in Uzbekistan." },
+    "visa-registration": { "title": "Uzbekistan Visa Registration Process", "description": "Understand who may need registration, timelines, documents, and common mistakes." },
+    "faq": { "title": "Uzbekistan Visa Registration FAQ", "description": "Answers to common questions about visitor registration in Uzbekistan." },
+    "about": { "title": "About Uzbekistan for Visitors", "description": "Travel overview, safety tips, destinations, currency, language, and emergency information." },
+    "contact": { "title": "Contact Visa Registration Support", "description": "Contact form and sample support details for Uzbekistan visitor registration guidance." }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Visitor-friendly visa registration guidance",
+      "title": "Understand your stay registration steps in Uzbekistan",
+      "description": "Clear multilingual information for foreign visitors, business travellers, and hosts preparing for registration requirements after arrival.",
+      "primaryCta": "Start with registration",
+      "secondaryCta": "Read FAQ",
+      "cardLabel": "Quick checklist",
+      "cardTitle": "Before you arrive",
+      "checklist": ["Confirm your visa or visa-free status", "Keep passport and entry documents accessible", "Ask your host or hotel about registration support"],
+      "stats": [
+        { "value": "3", "label": "Languages" },
+        { "value": "5", "label": "Core pages" },
+        { "value": "24/7", "label": "Self-service guidance" }
+      ]
+    },
+    "intro": {
+      "eyebrow": "Simple and practical",
+      "title": "Designed for travellers who need clear next steps",
+      "description": "The site explains the registration journey in plain language, highlights risks, and directs visitors to verify official requirements before taking action."
+    },
+    "why": {
+      "eyebrow": "Why register your visa?",
+      "title": "Registration helps keep your stay documented",
+      "description": "Depending on your travel status and accommodation, registration may be part of staying compliant during your visit.",
+      "items": [
+        { "title": "Avoid delays", "description": "Having documents prepared can reduce friction at hotels, host addresses, or departure checks." },
+        { "title": "Stay compliant", "description": "Registration records may help show that your stay followed local procedures." },
+        { "title": "Keep proof ready", "description": "Visitors should keep copies or digital confirmation where applicable." }
+      ]
+    },
+    "quick": {
+      "eyebrow": "Quick navigation",
+      "title": "Find the information you need",
+      "description": "Move directly to the most relevant section for your trip.",
+      "items": [
+        { "title": "Registration process", "description": "Who may need registration, documents, steps, and mistakes to avoid.", "href": "/visa-registration" },
+        { "title": "Common questions", "description": "Short answers about hotels, deadlines, missed registration, and documents.", "href": "/faq" },
+        { "title": "Visitor essentials", "description": "Useful information about Uzbekistan, safety, language, and emergency numbers.", "href": "/about" }
+      ]
+    },
+    "cta": {
+      "title": "Need help preparing your documents?",
+      "description": "Use the contact form for general guidance. Do not send sensitive passport details through unsecured channels.",
+      "button": "Contact us"
+    }
+  },
+  "visa": {
+    "eyebrow": "Registration guide",
+    "title": "Visa registration in Uzbekistan",
+    "description": "A practical overview of who may need registration, when to prepare it, what documents are commonly requested, and how to avoid preventable mistakes.",
+    "sections": [
+      { "title": "Who may need registration", "description": "Foreign visitors staying outside automated hotel registration or staying with private hosts may need to confirm local registration requirements." },
+      { "title": "Deadlines", "description": "Registration timing can depend on entry status, accommodation type, and current regulations. Confirm the exact deadline before arrival." },
+      { "title": "Required documents", "description": "Commonly requested documents may include passport, visa or entry stamp, accommodation address, host details, and travel dates." },
+      { "title": "Common mistakes", "description": "Leaving registration until departure, relying on assumptions, or losing proof of registration can create avoidable issues." },
+      { "title": "Government recommendations", "description": "Use official government portals or authorised providers where available and keep copies of all confirmations." }
+    ],
+    "process": {
+      "eyebrow": "Timeline",
+      "title": "A typical registration workflow",
+      "description": "The exact process varies, but most visitors can use this timeline as a planning checklist.",
+      "steps": [
+        { "title": "Confirm your status", "description": "Check whether your visa type, visa-free entry, or length of stay creates a registration obligation." },
+        { "title": "Collect documents", "description": "Prepare passport, entry documents, itinerary, and accommodation or host address information." },
+        { "title": "Coordinate with accommodation", "description": "Hotels often assist guests with registration; private hosts may need to use official channels." },
+        { "title": "Receive confirmation", "description": "Request a copy or digital proof and check that names, dates, and passport details are correct." },
+        { "title": "Keep proof accessible", "description": "Store registration evidence with your travel documents until you leave Uzbekistan." }
+      ]
+    },
+    "mistakes": {
+      "eyebrow": "Avoid",
+      "title": "Common mistakes",
+      "items": ["Assuming visa-free entry means no local registration is needed.", "Not checking whether each accommodation change requires an update.", "Discarding hotel slips or digital confirmations too early.", "Submitting inconsistent passport numbers, names, or arrival dates."]
+    },
+    "recommendations": {
+      "eyebrow": "Recommended",
+      "title": "Practical recommendations",
+      "items": ["Verify current rules through official sources before travel.", "Ask hotels or hosts how they handle registration before booking.", "Keep scanned copies of documents in secure cloud storage.", "Avoid sharing full passport data by email unless the channel is trusted."]
+    }
+  },
+  "faq": {
+    "eyebrow": "Answers",
+    "title": "Frequently asked questions",
+    "description": "General answers for planning. Treat these as informational, not official legal advice.",
+    "items": [
+      { "question": "Who needs registration?", "answer": "Many foreign visitors may need registration depending on stay length, visa status, and accommodation. Verify your situation with official sources." },
+      { "question": "How long can I stay?", "answer": "Permitted stay depends on your nationality, visa, and entry basis. Check your visa, entry stamp, and current government guidance." },
+      { "question": "What documents are required?", "answer": "Passport, visa or entry stamp, travel dates, and accommodation details are commonly requested, but exact requirements may vary." },
+      { "question": "Where do I register?", "answer": "Hotels may handle registration for guests. Private stays may require registration through official channels or assistance from the host." },
+      { "question": "Is hotel registration enough?", "answer": "It can be enough for the period you stay at that hotel, but confirm if you change accommodation or extend your trip." },
+      { "question": "What happens if I miss registration?", "answer": "Consequences may include administrative issues, fines, or departure complications. Seek official guidance immediately if you believe you missed a deadline." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Ask a general question",
+    "description": "Send us a message and it will be delivered directly to {{email}}. Please avoid submitting sensitive passport documents.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "Registration question",
+      "message": "Message",
+      "messagePlaceholder": "Tell us what you need help with",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "orEmailDirect": "Or email directly",
+      "openEmailApp": "Open in email app",
+      "success": "Your message has been sent to {{email}}. Thank you for reaching out!",
+      "error": "Could not send automatically right now. You can send your message directly to {{email}} using your email app."
+    },
+    "actions": {
+      "copyEmail": "Copy email",
+      "copied": "Copied!"
+    },
+    "note": {
+      "title": "Privacy reminder",
+      "description": "For your safety, please do not include full passport numbers, scans, or payment details in your message."
+    },
+    "info": {
+      "phone": "+998 71 000 00 00",
+      "email": "sarvarabdullayev1997@gmail.com"
+    },
+    "cards": [
+      { "type": "phone", "label": "Phone", "value": "+998 71 000 00 00" },
+      { "type": "email", "label": "Email", "value": "sarvarabdullayev1997@gmail.com" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Visitor overview",
+    "title": "About Uzbekistan",
+    "description": "Uzbekistan is known for Silk Road cities, historic architecture, hospitality, and growing tourism infrastructure.",
+    "overviewCards": [
+      { "title": "Tourism information", "description": "Plan routes around Tashkent, Samarkand, Bukhara, Khiva, mountain areas, and desert landscapes." },
+      { "title": "Safety tips", "description": "Keep identification accessible, use licensed transport where possible, and follow local guidance." },
+      { "title": "Useful links", "description": "Before deployment, add verified links to official tourism, immigration, and embassy resources." }
+    ],
+    "destinations": {
+      "eyebrow": "Popular destinations",
+      "title": "Places visitors often explore",
+      "description": "A short sample of destinations commonly included in travel plans.",
+      "items": [
+        { "name": "Tashkent", "description": "Capital city with museums, parks, metro architecture, and modern services." },
+        { "name": "Samarkand", "description": "Historic Silk Road city known for Registan Square and monumental architecture." },
+        { "name": "Bukhara", "description": "UNESCO-listed old city with madrasahs, minarets, and traditional crafts." },
+        { "name": "Khiva", "description": "Walled old town with preserved monuments and compact walking routes." }
+      ]
+    },
+    "facts": {
+      "eyebrow": "Essentials",
+      "title": "Useful visitor facts",
+      "description": "Keep these details handy when preparing travel materials.",
+      "items": [
+        { "label": "Currency", "value": "Uzbekistani soʻm (UZS). Card acceptance varies; carry some local cash." },
+        { "label": "Language", "value": "Uzbek is the state language. Russian and English may be used in tourist areas." },
+        { "label": "Emergency numbers", "value": "Common emergency numbers include 101 fire, 102 police, and 103 ambulance; verify locally." }
+      ]
+    }
+  },
+  "footer": {
+    "description": "A multilingual informational website template for visitors preparing for visa registration in Uzbekistan.",
+    "navigation": "Navigation",
+    "contact": "Contact details",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "copyright": "© {{year}} Amerika Sehrli Diyor. Informational template only.",
+    "social": ["Facebook", "Instagram", "LinkedIn"]
+  }
+}

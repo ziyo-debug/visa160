@@ -1,0 +1,200 @@
+{
+  "brand": { "name": "Amerika Sehrli Diyor", "tagline": "Ro‘yxatdan o‘tish bo‘yicha yordam" },
+  "nav": {
+    "primary": "Asosiy navigatsiya",
+    "home": "Bosh sahifa",
+    "visa": "Viza ro‘yxati",
+    "faq": "Savollar",
+    "about": "O‘zbekiston haqida",
+    "contact": "Aloqa",
+    "languageSwitcher": "Til almashtirgich",
+    "changeLanguage": "Tilni o‘zgartirish:",
+    "switchToDark": "Tungi rejimga o‘tish",
+    "switchToLight": "Kunduzgi rejimga o‘tish",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish"
+  },
+  "common": {
+    "learnMore": "Batafsil",
+    "verifyTitle": "Safardan oldin tekshiring",
+    "verifyText": "Bu sayt amaliy namunaviy ma’lumot beradi. Viza ro‘yxatidan o‘tish qoidalari o‘zgarishi mumkin; ishga tushirish yoki safardan oldin rasmiy davlat manbalari, mezbon, mehmonxona yoki litsenziyali tur operator orqali tasdiqlang."
+  },
+  "seo": {
+    "home": { "title": "O‘zbekistonda viza ro‘yxati", "description": "O‘zbekistonda bo‘lishni ro‘yxatdan o‘tkazish bo‘yicha ko‘p tilli qo‘llanma." },
+    "visa-registration": { "title": "O‘zbekistonda viza ro‘yxatidan o‘tish jarayoni", "description": "Kimga ro‘yxat kerakligi, muddatlar, hujjatlar va xatolar haqida." },
+    "faq": { "title": "Viza ro‘yxati bo‘yicha savollar", "description": "O‘zbekistonda tashrif buyuruvchilar ro‘yxati haqida javoblar." },
+    "about": { "title": "Mehmonlar uchun O‘zbekiston haqida", "description": "Sayohat, xavfsizlik, manzillar, valyuta, til va favqulodda raqamlar." },
+    "contact": { "title": "Viza ro‘yxati bo‘yicha aloqa", "description": "O‘zbekistonda ro‘yxatdan o‘tish bo‘yicha umumiy aloqa sahifasi." }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Mehmonlar uchun qulay qo‘llanma",
+      "title": "O‘zbekistonda bo‘lishni ro‘yxatdan o‘tkazish bosqichlarini tushuning",
+      "description": "Chet ellik mehmonlar, ishbilarmon sayohatchilar va mezbonlar uchun kelgandan keyingi ro‘yxat talablari haqida aniq ko‘p tilli ma’lumot.",
+      "primaryCta": "Ro‘yxat jarayonini boshlash",
+      "secondaryCta": "Savollarni o‘qish",
+      "cardLabel": "Tezkor ro‘yxat",
+      "cardTitle": "Kelishdan oldin",
+      "checklist": ["Viza yoki vizasiz kirish holatini tasdiqlang", "Pasport va kirish hujjatlarini yaqin tuting", "Mehmonxona yoki mezbondan ro‘yxat yordamini so‘rang"],
+      "stats": [
+        { "value": "3", "label": "Til" },
+        { "value": "5", "label": "Asosiy sahifa" },
+        { "value": "24/7", "label": "Mustaqil qo‘llanma" }
+      ]
+    },
+    "intro": {
+      "eyebrow": "Sodda va amaliy",
+      "title": "Aniq keyingi qadamlar kerak bo‘lgan sayohatchilar uchun",
+      "description": "Sayt ro‘yxat jarayonini oddiy tilda tushuntiradi, xavflarni ko‘rsatadi va rasmiy talablarni tasdiqlash zarurligini eslatadi."
+    },
+    "why": {
+      "eyebrow": "Nega ro‘yxatdan o‘tish kerak?",
+      "title": "Ro‘yxat sizning bo‘lishingizni hujjatlashtirishga yordam beradi",
+      "description": "Sayohat maqomi va turar joyga qarab ro‘yxat mahalliy tartiblarga rioya qilishning bir qismi bo‘lishi mumkin.",
+      "items": [
+        { "title": "Kechikishlarni kamaytirish", "description": "Hujjatlar tayyor bo‘lsa, mehmonxona, mezbon manzili yoki chiqish tekshiruvlarida muammo kamayadi." },
+        { "title": "Talablarga rioya qilish", "description": "Ro‘yxat yozuvlari mahalliy tartiblarga amal qilinganini ko‘rsatishga yordam beradi." },
+        { "title": "Tasdiqni saqlash", "description": "Mehmonlar tegishli nusxa yoki raqamli tasdiqni saqlashi kerak." }
+      ]
+    },
+    "quick": {
+      "eyebrow": "Tezkor navigatsiya",
+      "title": "Kerakli ma’lumotni toping",
+      "description": "Safaringizga mos bo‘limga to‘g‘ridan-to‘g‘ri o‘ting.",
+      "items": [
+        { "title": "Ro‘yxat jarayoni", "description": "Kimga kerakligi, hujjatlar, bosqichlar va oldini olish kerak bo‘lgan xatolar.", "href": "/visa-registration" },
+        { "title": "Ko‘p so‘raladigan savollar", "description": "Mehmonxona, muddatlar, o‘tkazib yuborilgan ro‘yxat va hujjatlar haqida qisqa javoblar.", "href": "/faq" },
+        { "title": "Mehmon uchun zarur ma’lumotlar", "description": "O‘zbekiston, xavfsizlik, til va favqulodda raqamlar haqida foydali ma’lumot.", "href": "/about" }
+      ]
+    },
+    "cta": {
+      "title": "Hujjatlarni tayyorlashda yordam kerakmi?",
+      "description": "Umumiy savollar uchun aloqa formasidan foydalaning. Himoyalanmagan kanallar orqali maxfiy pasport ma’lumotlarini yubormang.",
+      "button": "Bog‘lanish"
+    }
+  },
+  "visa": {
+    "eyebrow": "Ro‘yxat qo‘llanmasi",
+    "title": "O‘zbekistonda viza ro‘yxati",
+    "description": "Kimga ro‘yxat kerak bo‘lishi, qachon tayyorlanish, qaysi hujjatlar so‘ralishi va xatolardan qochish haqida amaliy sharh.",
+    "sections": [
+      { "title": "Kimga kerak bo‘lishi mumkin", "description": "Avtomatik mehmonxona ro‘yxatidan tashqarida yoki xususiy mezbonda qoladigan chet elliklar mahalliy talablarni tekshirishi mumkin." },
+      { "title": "Muddatlar", "description": "Muddat kirish maqomi, turar joy turi va amaldagi qoidalarga bog‘liq. Kelishdan oldin aniq muddatni tasdiqlang." },
+      { "title": "Kerakli hujjatlar", "description": "Pasport, viza yoki kirish shtampi, turar joy manzili, mezbon ma’lumotlari va sayohat sanalari so‘ralishi mumkin." },
+      { "title": "Ko‘p uchraydigan xatolar", "description": "Ro‘yxatni oxirgi kunga qoldirish, taxminlarga tayanish yoki tasdiqni yo‘qotish muammo keltirishi mumkin." },
+      { "title": "Davlat tavsiyalari", "description": "Imkon bo‘lsa rasmiy portallar yoki vakolatli xizmatlardan foydalaning va barcha tasdiqlar nusxasini saqlang." }
+    ],
+    "process": {
+      "eyebrow": "Vaqt jadvali",
+      "title": "Odatdagi ro‘yxat jarayoni",
+      "description": "Aniq jarayon farq qilishi mumkin, ammo bu jadval rejalashtirish uchun foydali.",
+      "steps": [
+        { "title": "Maqomingizni aniqlang", "description": "Viza turi, vizasiz kirish yoki qolish muddati ro‘yxat majburiyatini keltiradimi, tekshiring." },
+        { "title": "Hujjatlarni to‘plang", "description": "Pasport, kirish hujjatlari, yo‘nalish va turar joy yoki mezbon manzilini tayyorlang." },
+        { "title": "Turar joy bilan kelishing", "description": "Mehmonxonalar ko‘pincha yordam beradi; xususiy mezbonlar rasmiy kanallardan foydalanishi mumkin." },
+        { "title": "Tasdiq oling", "description": "Nusxa yoki raqamli tasdiq so‘rang va ism, sana, pasport ma’lumotlari to‘g‘riligini tekshiring." },
+        { "title": "Tasdiqni saqlang", "description": "O‘zbekistondan chiqmaguningizcha ro‘yxat dalilini sayohat hujjatlari bilan saqlang." }
+      ]
+    },
+    "mistakes": {
+      "eyebrow": "Oldini oling",
+      "title": "Ko‘p uchraydigan xatolar",
+      "items": ["Vizasiz kirish ro‘yxat talab qilmaydi deb o‘ylash.", "Turar joy o‘zgarganda yangilash kerakligini tekshirmaslik.", "Mehmonxona varaqalari yoki raqamli tasdiqlarni erta tashlab yuborish.", "Pasport raqami, ism yoki kelish sanasida nomuvofiqlik kiritish."]
+    },
+    "recommendations": {
+      "eyebrow": "Tavsiya",
+      "title": "Amaliy tavsiyalar",
+      "items": ["Safardan oldin amaldagi qoidalarni rasmiy manbalardan tekshiring.", "Bron qilishdan oldin mehmonxona yoki mezbondan ro‘yxat tartibini so‘rang.", "Hujjat nusxalarini xavfsiz bulut xotirasida saqlang.", "Kanal ishonchli bo‘lmasa, pasport ma’lumotlarini email orqali yubormang."]
+    }
+  },
+  "faq": {
+    "eyebrow": "Javoblar",
+    "title": "Ko‘p so‘raladigan savollar",
+    "description": "Rejalashtirish uchun umumiy javoblar. Bular rasmiy yuridik maslahat emas.",
+    "items": [
+      { "question": "Kim ro‘yxatdan o‘tishi kerak?", "answer": "Ko‘plab chet ellik mehmonlarga qolish muddati, viza maqomi va turar joyga qarab ro‘yxat kerak bo‘lishi mumkin. Holatingizni rasmiy manbalardan tekshiring." },
+      { "question": "Qancha muddat qolishim mumkin?", "answer": "Ruxsat etilgan muddat fuqarolik, viza va kirish asosiga bog‘liq. Viza, kirish shtampi va amaldagi ko‘rsatmalarni tekshiring." },
+      { "question": "Qanday hujjatlar kerak?", "answer": "Pasport, viza yoki kirish shtampi, sayohat sanalari va turar joy ma’lumotlari ko‘pincha so‘raladi, ammo aniq talablar farq qilishi mumkin." },
+      { "question": "Qayerda ro‘yxatdan o‘tiladi?", "answer": "Mehmonxonalar mehmonlar uchun ro‘yxatni amalga oshirishi mumkin. Xususiy turar joy uchun rasmiy kanallar yoki mezbon yordami kerak bo‘lishi mumkin." },
+      { "question": "Mehmonxona ro‘yxati yetarlimi?", "answer": "Mehmonxonada qolgan davr uchun yetarli bo‘lishi mumkin, ammo turar joy o‘zgarsa yoki safar uzaysa, tekshiring." },
+      { "question": "Ro‘yxatdan o‘tishni o‘tkazib yuborsam nima bo‘ladi?", "answer": "Ma’muriy muammolar, jarimalar yoki chiqishda qiyinchiliklar bo‘lishi mumkin. Muddat o‘tgan deb hisoblasangiz, darhol rasmiy maslahat oling." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Aloqa",
+    "title": "Umumiy savol yuboring",
+    "description": "Xabar yuboring — u to‘g‘ridan-to‘g‘ri {{email}} manziliga yetkaziladi. Iltimos, maxfiy pasport hujjatlarini yubormang.",
+    "form": {
+      "name": "Ism",
+      "namePlaceholder": "To‘liq ismingiz",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "subject": "Mavzu",
+      "subjectPlaceholder": "Ro‘yxat bo‘yicha savol",
+      "message": "Xabar",
+      "messagePlaceholder": "Nimada yordam kerakligini yozing",
+      "submit": "Xabar yuborish",
+      "sending": "Yuborilmoqda...",
+      "orEmailDirect": "Yoki email orqali yozing",
+      "openEmailApp": "Email ilovasida ochish",
+      "success": "Xabaringiz {{email}} manziliga yuborildi. Murojaatingiz uchun rahmat!",
+      "error": "Avtomatik yuborish amalga oshmadi. Xabaringizni email ilovangiz orqali to‘g‘ridan-to‘g‘ri {{email}} manziliga yuborishingiz mumkin."
+    },
+    "actions": {
+      "copyEmail": "Emailni nusxalash",
+      "copied": "Nusxalandi!"
+    },
+    "note": {
+      "title": "Xavfsizlik eslatmasi",
+      "description": "Xavfsizligingiz uchun xabarda to‘liq pasport raqamlari, hujjat nusxalari yoki to‘lov ma’lumotlarini yozmang."
+    },
+    "info": {
+      "phone": "+998 71 000 00 00",
+      "email": "sarvarabdullayev1997@gmail.com"
+    },
+    "cards": [
+      { "type": "phone", "label": "Telefon", "value": "+998 71 000 00 00" },
+      { "type": "email", "label": "Email", "value": "sarvarabdullayev1997@gmail.com" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Mehmonlar uchun sharh",
+    "title": "O‘zbekiston haqida",
+    "description": "O‘zbekiston Ipak yo‘li shaharlari, tarixiy me’morchilik, mehmondo‘stlik va rivojlanayotgan turizm infratuzilmasi bilan mashhur.",
+    "overviewCards": [
+      { "title": "Turizm ma’lumotlari", "description": "Toshkent, Samarqand, Buxoro, Xiva, tog‘ hududlari va cho‘l manzaralari bo‘ylab yo‘nalish tuzing." },
+      { "title": "Xavfsizlik maslahatlari", "description": "Shaxsni tasdiqlovchi hujjatni yaqin tuting, imkon qadar litsenziyali transportdan foydalaning va mahalliy ko‘rsatmalarga amal qiling." },
+      { "title": "Foydali havolalar", "description": "Ishga tushirishdan oldin rasmiy turizm, immigratsiya va elchixona manbalariga tekshirilgan havolalar qo‘shing." }
+    ],
+    "destinations": {
+      "eyebrow": "Mashhur yo‘nalishlar",
+      "title": "Mehmonlar ko‘p boradigan joylar",
+      "description": "Sayohat rejasiga tez-tez kiritiladigan manzillar namunasi.",
+      "items": [
+        { "name": "Toshkent", "description": "Muzeylar, parklar, metro arxitekturasi va zamonaviy xizmatlarga ega poytaxt." },
+        { "name": "Samarqand", "description": "Registon maydoni va ulkan me’moriy obidalari bilan mashhur Ipak yo‘li shahri." },
+        { "name": "Buxoro", "description": "Madrasalar, minoralar va hunarmandchilikka boy UNESCO eski shahri." },
+        { "name": "Xiva", "description": "Saqlangan obidalar va ixcham piyoda yo‘nalishlarga ega devorli eski shahar." }
+      ]
+    },
+    "facts": {
+      "eyebrow": "Zarur ma’lumotlar",
+      "title": "Foydali faktlar",
+      "description": "Sayohat materiallarini tayyorlashda bularni yodda tuting.",
+      "items": [
+        { "label": "Valyuta", "value": "O‘zbekiston so‘mi (UZS). Karta qabul qilinishi farq qiladi; biroz naqd pul olib yuring." },
+        { "label": "Til", "value": "Davlat tili — o‘zbek tili. Turistik joylarda rus va ingliz tillari ishlatilishi mumkin." },
+        { "label": "Favqulodda raqamlar", "value": "Keng tarqalgan raqamlar: 101 yong‘in, 102 militsiya, 103 tez yordam; joyida tekshiring." }
+      ]
+    }
+  },
+  "footer": {
+    "description": "O‘zbekistonda viza ro‘yxatiga tayyorlanayotgan mehmonlar uchun ko‘p tilli axborot sayt namunasi.",
+    "navigation": "Navigatsiya",
+    "contact": "Aloqa ma’lumotlari",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "copyright": "© {{year}} Amerika Sehrli Diyor. Faqat axborot namunasi.",
+    "social": ["Facebook", "Instagram", "LinkedIn"]
+  }
+}
