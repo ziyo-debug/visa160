@@ -138,6 +138,7 @@
       "orEmailDirect": "Or email directly",
       "openEmailApp": "Open in email app",
       "success": "Your message has been sent to {{email}}. Thank you for reaching out!",
+      "activation": "One-time activation email sent to {{email}}. Please open it (check Spam/Junk too) and click Activate Form to enable automatic delivery.",
       "error": "Could not send automatically right now. You can send your message directly to {{email}} using your email app."
     },
     "actions": {

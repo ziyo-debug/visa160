@@ -16,12 +16,13 @@ const inputClasses =
 export default function ContactForm({ recipientEmail = 'sarvarabdullayev1997@gmail.com' }) {
   const { t } = useTranslation();
   const [values, setValues] = useState(initialValues);
-  const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'error'
+  const [honey, setHoney] = useState('');
+  const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'activation' | 'error'
 
   const handleChange = (event) => {
     const { name, value } = event.target;
     setValues((prev) => ({ ...prev, [name]: value }));
-    if (status === 'error') setStatus('idle');
+    if (status === 'error' || status === 'activation') setStatus('idle');
   };
 
   const buildMailtoHref = () => {
@@ -34,10 +35,11 @@ export default function ContactForm({ recipientEmail = 'sarvarabdullayev1997@gma
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+    if (honey) return;
     setStatus('submitting');
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(recipientEmail)}`, {
+      const response = await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -51,12 +53,21 @@ export default function ContactForm({ recipientEmail = 'sarvarabdullayev1997@gma
           subject: values.subject.trim(),
           message: values.message.trim(),
           _template: 'table',
+          _captcha: 'false',
+          _honey: honey,
         }),
       });
 
       const data = await response.json().catch(() => null);
-      if (!response.ok || (data && data.success === 'false')) {
-        throw new Error('Failed to send message');
+      const message = String(data?.message || '').toLowerCase();
+
+      if (message.includes('activation') || message.includes('activate')) {
+        setStatus('activation');
+        return;
+      }
+
+      if (!response.ok || (data && data.success !== 'true' && data.success !== true)) {
+        throw new Error(data?.message || 'Failed to send message');
       }
 
       setStatus('success');
@@ -73,6 +84,16 @@ export default function ContactForm({ recipientEmail = 'sarvarabdullayev1997@gma
       onSubmit={handleSubmit}
       className="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft transition-colors dark:border-slate-800 dark:bg-slate-900 sm:p-8"
     >
+      <input
+        type="text"
+        name="_honey"
+        value={honey}
+        onChange={(event) => setHoney(event.target.value)}
+        tabIndex={-1}
+        autoComplete="off"
+        className="hidden"
+        aria-hidden="true"
+      />
       <div className="grid gap-5">
         <div className="grid gap-5 sm:grid-cols-2">
           <label className="grid gap-2 text-sm font-semibold text-ink dark:text-slate-100">
@@ -163,6 +184,16 @@ export default function ContactForm({ recipientEmail = 'sarvarabdullayev1997@gma
           >
             <CheckCircle2 size={18} className="mt-0.5 flex-none text-accent" aria-hidden="true" />
             <p>{t('contact.form.success', { email: recipientEmail })}</p>
+          </div>
+        )}
+
+        {status === 'activation' && (
+          <div
+            role="status"
+            className="flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950 dark:border-amber-800/80 dark:bg-amber-950/50 dark:text-amber-100"
+          >
+            <AlertCircle size={18} className="mt-0.5 flex-none text-amber-600 dark:text-amber-400" aria-hidden="true" />
+            <p>{t('contact.form.activation', { email: recipientEmail })}</p>
           </div>
         )}
 

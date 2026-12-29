@@ -138,6 +138,7 @@
       "orEmailDirect": "Yoki email orqali yozing",
       "openEmailApp": "Email ilovasida ochish",
       "success": "Xabaringiz {{email}} manziliga yuborildi. Murojaatingiz uchun rahmat!",
+      "activation": "Bir martalik faollashtirish xati {{email}} manziliga yuborildi. Uni oching (Spam papkasini ham tekshiring) va avtomatik yuborishni yoqish uchun Activate Form tugmasini bosing.",
       "error": "Avtomatik yuborish amalga oshmadi. Xabaringizni email ilovangiz orqali to‘g‘ridan-to‘g‘ri {{email}} manziliga yuborishingiz mumkin."
     },
     "actions": {
